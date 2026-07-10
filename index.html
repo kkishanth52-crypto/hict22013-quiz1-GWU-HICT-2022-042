@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Quiz - Evaluation</title>
+    <style>
+        /* Document Framework Configuration */
+        body {
+            margin: 0;
+            padding: 25px;
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: rgb(255, 255, 255);
+        }
+
+        /* Top Module Alignment */
+        body > header {
+            background-color: rgb(37, 99, 235); /* Required Blue */
+            color: rgb(255, 255, 255);
+            text-align: center;
+            padding: 22px;
+            font-weight: 700;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        /* 3-Axis Middleware Alignment (Grid Core) */
+        body > main {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* Generates 3 equal-width columns */
+            gap: 20px; /* Visually uniform spacing gap */
+            margin-bottom: 20px;
+        }
+
+        /* Target Components Inside Core Row */
+        body > main > section {
+            text-align: center;
+            padding: 62px 0;
+            font-weight: 600;
+            color: rgb(255, 255, 255);
+            border-radius: 6px;
+        }
+
+        /* Direct Positional Styling via nth-child selectors (No explicit classes) */
+        body > main > section:nth-child(1) { background-color: rgb(220, 38, 38); } /* Required Red */
+        body > main > section:nth-child(2) { background-color: rgb(22, 163, 74); } /* Required Green */
+        body > main > section:nth-child(3) { background-color: rgb(250, 204, 21); color: rgb(0, 0, 0); } /* Required Yellow */
+
+        /* Base Component Execution */
+        body > footer {
+            background-color: rgb(107, 114, 128); /* Required Grey */
+            color: rgb(255, 255, 255);
+            text-align: center;
+            padding: 22px;
+            font-weight: 700;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Block Component -->
+    <header>My Header</header>
+
+    <!-- Middleware 3-Column Core Structure -->
+    <main>
+        <section>Box 1</section>
+        <section>Box 2</section>
+        <section>Box 3</section>
+    </main>
+
+    <!-- Bottom Terminal Component -->
+    <footer>My Footer</footer>
+
+</body>
+</html>
